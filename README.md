@@ -23,3 +23,5 @@ Build a 13-week rolling cash flow forecast that shifts finance from reactive bal
 - Waterfall visualization shows exactly when and why cash position changes week-to-week
 
 
+**🌱 Note**
+- All data used in this project is synthetic and was independently designed with AI assistance. No real customer data or confidential business information was used. The project is intended solely for portfolio demonstration purposes.
