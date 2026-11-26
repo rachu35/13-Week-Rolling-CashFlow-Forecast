@@ -12,7 +12,7 @@ The real question finance needs answered isn't "how much cash do we have today?"
 <br>
 
 ### 🪴 My idea about this project
-Build a 13-week rolling cash flow forecast that shifts finance from reactive balance-checking to proactive risk management, the goal is turning **knowing today's balance** into **knowing whether tomorrow is a problem.**
+Build a 13-week rolling cash flow forecast that shifts finance from reactive balance checking to proactive risk management, the goal is turning **knowing today's balance** into **knowing whether tomorrow is a problem.**
 
 
 **🌱 Excel**
